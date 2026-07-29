@@ -12,4 +12,5 @@ List<Doctor> displayAllDoctors();
 Doctor displayDoctorById(long id);
 String deleteDoctorById(long id);
 List<Doctor> displayDoctorsByGender(String gender);
+Long doctorCount();
 }

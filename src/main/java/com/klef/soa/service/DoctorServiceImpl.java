@@ -70,4 +70,10 @@ public class DoctorServiceImpl implements DoctorService
 		return repo.findByGender(gender);
 	}
 
+	@Override
+	public Long doctorCount() {
+		// TODO Auto-generated method stub
+		return repo.count();
+	}
+
 }
